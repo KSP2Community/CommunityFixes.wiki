@@ -1,4 +1,3 @@
-# Adding your fix
 To add your fix, please make a pull request with your changes in a new feature-* branch.
 
 ## Fix class format
