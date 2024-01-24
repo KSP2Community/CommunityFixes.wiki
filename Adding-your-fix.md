@@ -19,4 +19,4 @@ public override void OnInitialized()
 }
 ```
 
-An on/off toggle setting is automatically defined for your fix in Main Menu->Mods->Configuration Manager.
+An on/off toggle setting is automatically defined for your fix in Main Menu->Settings->Mods->Community Fixes.
